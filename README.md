@@ -1,0 +1,1 @@
+# kazygurt-map
